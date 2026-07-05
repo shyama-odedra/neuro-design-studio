@@ -13,8 +13,3 @@ A sleek, modern, and fully responsive landing page built for a futuristic AI-dri
 
 * **Structure:** HTML5
 * **Styling & Animation:** CSS3 (Flexbox, CSS Grid, Custom Transitions, Hover Effects)
-
-## 📸 Preview
-
-*(Tip: You can upload your screenshots into a folder named `images` in your repository and link them here like this)*
-![Hero Section](Screenshot%202026-07-05%20174545.jpg)
